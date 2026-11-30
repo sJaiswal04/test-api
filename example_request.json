@@ -1,0 +1,20 @@
+{
+  "logs": [
+    "INFO: Request processed GET /health status=200",
+    "ERROR: AttributeError: 'NoneType' object has no attribute 'email'",
+    "Traceback (most recent call last):",
+    "  File \"app/users.py\", line 42, in create_user",
+    "AttributeError: 'NoneType' object has no attribute 'email'"
+  ],
+  "target_base_url": "http://127.0.0.1:8000",
+  "endpoints": [
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/missing-route",
+      "method": "GET"
+    }
+  ]
+}
